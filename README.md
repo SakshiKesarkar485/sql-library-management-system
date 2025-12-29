@@ -1,10 +1,3 @@
-Perfect 👍
-Below is a **professionally written `README.md`** that you can **directly copy-paste into GitHub** for your **Library Management System (SQL Project)**.
-
-It is written exactly how evaluators and recruiters expect it 👇
-
----
-
 # 📚 Library Management System – SQL Project
 
 ## 📌 Project Overview
